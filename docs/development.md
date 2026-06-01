@@ -44,30 +44,33 @@ Implemented:
 - Frontend API wrapper around Tauri `invoke`
 - Rust command registration
 - JSON format / minify backend stub with parse diagnostics
+- placeholder Tauri app icon
 - Placeholder jq and diff commands
 - Architecture and README docs
 
 Not implemented yet:
 
-- package lockfile
-- installed dependencies
 - real jq execution
 - real diff hunks
 - file open / save commands
 - YAML / TOML / XML / properties formatters
 - broader diagnostics beyond JSON parsing
 
-At the time this scaffold was created, the local environment had `node`, but did not have `pnpm`, `npm`, `cargo`, or `rustc` available in PATH.
+The local development environment has been bootstrapped with Homebrew Node, pnpm, and Rust stable through Homebrew rustup.
 
 ## Setup
 
 Install the required toolchain:
 
 ```sh
-brew install rustup-init
-rustup-init
-corepack enable
-corepack prepare pnpm@latest --activate
+brew install node pnpm rustup-init
+rustup default stable
+```
+
+If `cargo` is not found in a new terminal, add Homebrew rustup to PATH:
+
+```sh
+echo 'export PATH="/opt/homebrew/opt/rustup/bin:$PATH"' >> ~/.zshrc
 ```
 
 Then install project dependencies:
@@ -86,6 +89,12 @@ Build the desktop app:
 
 ```sh
 pnpm build
+```
+
+Build a DMG for distribution:
+
+```sh
+pnpm build:dmg
 ```
 
 Run checks:
