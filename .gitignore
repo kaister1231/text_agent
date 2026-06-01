@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+target/
+
+# Build outputs
+dist/
+build/
+src-tauri/target/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Tauri generated bundles
+src-tauri/gen/

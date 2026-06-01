@@ -1,0 +1,138 @@
+:root {
+  color: #d7dde8;
+  background: #181a1f;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.workbench {
+  display: grid;
+  grid-template-columns: 72px minmax(420px, 1fr) minmax(320px, 42vw);
+  grid-template-rows: minmax(0, 1fr) 28px;
+  width: 100%;
+  height: 100%;
+  min-width: 860px;
+  background: #1c1f25;
+}
+
+.tool-rail {
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 8px;
+  border-right: 1px solid #30343d;
+  background: #16191f;
+}
+
+.tool-button {
+  min-height: 36px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #aab3c2;
+  background: transparent;
+  cursor: pointer;
+}
+
+.tool-button:hover,
+.tool-button.is-active {
+  color: #ffffff;
+  border-color: #3c4658;
+  background: #242a34;
+}
+
+.editor-pane,
+.output-pane {
+  display: grid;
+  grid-template-rows: 44px minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+}
+
+.editor-pane {
+  border-right: 1px solid #30343d;
+}
+
+.pane-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-bottom: 1px solid #30343d;
+  background: #20242c;
+}
+
+.pane-toolbar select,
+.pane-toolbar button {
+  height: 28px;
+  border: 1px solid #3b4350;
+  border-radius: 5px;
+  color: #e6ebf4;
+  background: #2a303a;
+}
+
+.pane-toolbar button {
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.pane-toolbar button:hover {
+  background: #343b48;
+}
+
+.editor-surface,
+.output-surface {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+
+.editor-surface .cm-editor {
+  height: 100%;
+  background: #1c1f25;
+}
+
+.editor-surface .cm-scroller {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 13px;
+}
+
+.output-surface {
+  margin: 0;
+  padding: 12px;
+  color: #dbe4f0;
+  background: #181b21;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+.status-bar {
+  grid-column: 2 / 4;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-top: 1px solid #30343d;
+  color: #9fa9ba;
+  background: #171a20;
+  font-size: 12px;
+}
