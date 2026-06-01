@@ -44,6 +44,14 @@ impl<T> TextAgentResult<T> {
     }
 
     pub fn failure(code: impl Into<String>, message: impl Into<String>) -> Self {
+        Self::failure_with_diagnostics(code, message, Vec::new())
+    }
+
+    pub fn failure_with_diagnostics(
+        code: impl Into<String>,
+        message: impl Into<String>,
+        diagnostics: Vec<Diagnostic>,
+    ) -> Self {
         Self {
             ok: false,
             data: None,
@@ -51,7 +59,7 @@ impl<T> TextAgentResult<T> {
                 code: code.into(),
                 message: message.into(),
             }),
-            diagnostics: Vec::new(),
+            diagnostics,
         }
     }
 }

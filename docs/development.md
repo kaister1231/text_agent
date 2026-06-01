@@ -43,7 +43,7 @@ Implemented:
 - CodeMirror editor mounting
 - Frontend API wrapper around Tauri `invoke`
 - Rust command registration
-- JSON format / minify backend stub
+- JSON format / minify backend stub with parse diagnostics
 - Placeholder jq and diff commands
 - Architecture and README docs
 
@@ -55,7 +55,7 @@ Not implemented yet:
 - real diff hunks
 - file open / save commands
 - YAML / TOML / XML / properties formatters
-- diagnostics mapped into CodeMirror decorations
+- broader diagnostics beyond JSON parsing
 
 At the time this scaffold was created, the local environment had `node`, but did not have `pnpm`, `npm`, `cargo`, or `rustc` available in PATH.
 

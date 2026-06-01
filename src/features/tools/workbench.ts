@@ -1,4 +1,5 @@
 import { createEditor } from "../editor/create-editor";
+import { applyEditorDiagnostics } from "../editor/diagnostics";
 import { textAgentApi } from "../../lib/text-agent-api";
 import type { TextFormat, TextOperation } from "../../lib/types";
 
@@ -68,6 +69,8 @@ export function mountWorkbench(root: HTMLElement): void {
           sortKeys: false,
         },
       });
+
+      applyEditorDiagnostics(editor, result.diagnostics);
 
       if (result.ok && result.data) {
         output.textContent = result.data.output;

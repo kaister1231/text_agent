@@ -46,6 +46,10 @@ pub struct FormatTextData {
 pub fn format_text(payload: FormatTextPayload) -> TextAgentResult<FormatTextData> {
     match formats::format_text(&payload) {
         Ok(output) => TextAgentResult::success(FormatTextData { output }),
-        Err(error) => TextAgentResult::failure("format_failed", error),
+        Err(error) => TextAgentResult::failure_with_diagnostics(
+            error.code,
+            error.message,
+            error.diagnostics,
+        ),
     }
 }

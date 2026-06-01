@@ -1,6 +1,7 @@
 import { defaultKeymap, history, historyKeymap } from "@codemirror/commands";
 import { json } from "@codemirror/lang-json";
 import { bracketMatching, syntaxHighlighting, defaultHighlightStyle } from "@codemirror/language";
+import { lintGutter } from "@codemirror/lint";
 import { searchKeymap } from "@codemirror/search";
 import { EditorState } from "@codemirror/state";
 import { EditorView, keymap, lineNumbers } from "@codemirror/view";
@@ -17,6 +18,7 @@ export function createEditor({ parent, doc = "" }: CreateEditorOptions): EditorV
       doc,
       extensions: [
         lineNumbers(),
+        lintGutter(),
         history(),
         bracketMatching(),
         json(),
