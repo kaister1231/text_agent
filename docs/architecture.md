@@ -73,3 +73,11 @@ The first screen should be the real tool surface:
 - bottom status bar: format, line ending, encoding, diagnostics
 
 Avoid a marketing landing page inside the app.
+
+## UI Design Direction
+
+The app should follow a flat, simple, restrained desktop-tool design language. Use VS Code as the primary reference for density, panel proportions, neutral dark surfaces, and editor-first composition.
+
+Do not introduce decorative cards, large rounded sections, gradients, hero layouts, or playful visual styling. Component sizing should stay compact and proportionate: narrow tool rail, compact toolbar, readable editor, and quiet status bar.
+
+Detailed UI rules live in [ui-guidelines.md](ui-guidelines.md).

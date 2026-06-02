@@ -69,7 +69,7 @@ CodeMirror UI
   -> structured result back to UI
 ```
 
-See [docs/architecture.md](docs/architecture.md) for the initial design and [docs/development.md](docs/development.md) for contributor and AI handoff notes.
+See [docs/architecture.md](docs/architecture.md) for the initial design, [docs/development.md](docs/development.md) for contributor and AI handoff notes, and [docs/ui-guidelines.md](docs/ui-guidelines.md) for the UI design direction.
 
 ## MVP Scope
 

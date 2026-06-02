@@ -181,6 +181,20 @@ The frontend should not own:
 - heavy text transformations
 - format-specific parse logic when Rust has a suitable library
 
+## UI Rules
+
+All UI work should follow [ui-guidelines.md](ui-guidelines.md).
+
+The design language is flat, simple, restrained, and programmer-focused. Use VS Code as the main reference for layout density, panel boundaries, component scale, and editor-first hierarchy.
+
+When adding components:
+
+- keep controls compact
+- keep panels structurally flat
+- avoid decorative cards and gradients
+- preserve stable editor/output proportions
+- update `docs/ui-guidelines.md` if the design direction changes
+
 ## Backend Rules
 
 Tauri commands should be thin. A command should:
