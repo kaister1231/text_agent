@@ -21,6 +21,7 @@ body,
 
 button,
 select {
+  appearance: none;
   font: inherit;
 }
 
@@ -90,13 +91,35 @@ select {
   background: #2a303a;
 }
 
+.pane-toolbar select {
+  min-width: 104px;
+  padding: 0 28px 0 9px;
+  background-color: #252b34;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #9fa9ba 50%),
+    linear-gradient(135deg, #9fa9ba 50%, transparent 50%);
+  background-position:
+    calc(100% - 15px) 12px,
+    calc(100% - 10px) 12px;
+  background-repeat: no-repeat;
+  background-size: 5px 5px;
+  cursor: pointer;
+}
+
 .pane-toolbar button {
   padding: 0 10px;
   cursor: pointer;
 }
 
+.pane-toolbar select:hover,
 .pane-toolbar button:hover {
   background: #343b48;
+}
+
+.pane-toolbar select:focus-visible,
+.pane-toolbar button:focus-visible {
+  outline: 1px solid #6f849f;
+  outline-offset: 1px;
 }
 
 .editor-surface,
